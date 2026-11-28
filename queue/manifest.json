@@ -345,7 +345,9 @@
     "media_url": "https://raw.githubusercontent.com/vtrzmartil-stack/persona-ia-publisher/main/media/reels-novos/duvida-09.mp4",
     "caption": "Tira-dúvidas 🙋 \"Posso usar no TikTok e no Instagram ao mesmo tempo?\"\nClaro! O mesmo conteúdo funciona em simultâneo nas duas redes 📱\n\nMais dúvidas? Link na bio: persona-ia.pages.dev/comprar\n#personaia #modelovirtual #iainfluencer #inteligenciaartificial #avatarvirtual",
     "theme": "duvida",
-    "status": "pending"
+    "status": "published",
+    "published_media_id": "18577481800072610",
+    "published_at": "2026-11-28T19:28:45Z"
   },
   {
     "id": "novo-caixinha-09",
@@ -353,6 +355,8 @@
     "media_url": "https://raw.githubusercontent.com/vtrzmartil-stack/persona-ia-publisher/main/media/reels-novos/caixinha-09.mp4",
     "caption": "Caixinha de perguntas 💬 \"Recebo atualizações depois de comprar?\"\nSim, sempre melhorando a tecnologia pra você 🔄\n\nLink na bio: persona-ia.pages.dev/comprar\n#personaia #modelovirtual #iainfluencer #inteligenciaartificial #avatarvirtual",
     "theme": "caixinha",
-    "status": "pending"
+    "status": "published",
+    "published_media_id": "18198502150395042",
+    "published_at": "2026-11-28T19:29:38Z"
   }
 ]
