@@ -358,5 +358,21 @@
     "status": "published",
     "published_media_id": "18198502150395042",
     "published_at": "2026-11-28T19:29:38Z"
+  },
+  {
+    "id": "novo-explicativo-09",
+    "type": "reels",
+    "media_url": "https://raw.githubusercontent.com/vtrzmartil-stack/persona-ia-publisher/main/media/reels-novos/explicativo-09.mp4",
+    "caption": "Conteúdo autêntico, engajador e vendável — mesmo sendo 100% gerado por IA. É mais simples do que parece 🚀\n\nCrie a sua também: persona-ia.pages.dev/comprar\n#personaia #modelovirtual #iainfluencer #inteligenciaartificial #avatarvirtual",
+    "theme": "explicativo",
+    "status": "pending"
+  },
+  {
+    "id": "novo-exemplo-05",
+    "type": "reels",
+    "media_url": "https://raw.githubusercontent.com/vtrzmartil-stack/persona-ia-publisher/main/media/reels-novos/exemplo-05.mp4",
+    "caption": "Beleza e skincare também é um dos nichos que mais funcionam com modelo virtual de IA 🔥 Quer ver como fica no seu nicho?\n\nLink na bio: persona-ia.pages.dev/comprar\n#personaia #modelovirtual #iainfluencer #inteligenciaartificial #avatarvirtual #beleza",
+    "theme": "exemplo",
+    "status": "pending"
   }
 ]
