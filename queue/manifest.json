@@ -385,7 +385,9 @@
     "media_url": "https://raw.githubusercontent.com/vtrzmartil-stack/persona-ia-publisher/main/media/reels-novos/duvida-10.mp4",
     "caption": "Tira-dúvidas 🙋 \"E se eu não tiver nada de design ou edição?\"\nRelaxa, a gente já deixa tudo pronto pra você publicar 🛋️\n\nMais dúvidas? Link na bio: persona-ia.pages.dev/comprar\n#personaia #modelovirtual #iainfluencer #inteligenciaartificial #avatarvirtual",
     "theme": "duvida",
-    "status": "pending"
+    "status": "published",
+    "published_media_id": "18144574942619738",
+    "published_at": "2026-12-01T00:52:00Z"
   },
   {
     "id": "novo-caixinha-10",
@@ -393,6 +395,8 @@
     "media_url": "https://raw.githubusercontent.com/vtrzmartil-stack/persona-ia-publisher/main/media/reels-novos/caixinha-10.mp4",
     "caption": "Caixinha de perguntas 💬 \"Preciso aparecer o tempo todo nas redes?\"\nNão! Você escolhe o nível de exposição que quiser 🙈\n\nLink na bio: persona-ia.pages.dev/comprar\n#personaia #modelovirtual #iainfluencer #inteligenciaartificial #avatarvirtual",
     "theme": "caixinha",
-    "status": "pending"
+    "status": "published",
+    "published_media_id": "17948928522364029",
+    "published_at": "2026-12-01T00:52:42Z"
   }
 ]
